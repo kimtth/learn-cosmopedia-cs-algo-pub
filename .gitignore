@@ -58,7 +58,6 @@ release/
 uv.lock
 /docs/*.jsonl
 /docs/headwords/*.jsonl
-/docs/headwords/software-architect-glossary-*.md
 /docs/last-render.md
 !/images/logo/*.png
 !/images/logo/*.svg
