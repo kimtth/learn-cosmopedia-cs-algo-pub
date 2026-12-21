@@ -1,0 +1,28 @@
+[book]
+slug = "cs-algo"
+# Release files are named <file_prefix>_<Language>_Edition_pub.pdf; the prefix is Cosmopedia_<module short forms joined by "-">.
+file_prefix = "Cosmopedia_CS-ALGO"
+title = "Cosmopedia Specialist Modules – Computer Science and Algorithms"
+cover_lines = ["Computer Science", "Algorithms"]
+footer = "Specialist Encyclopedia"
+language = "ko"
+# Set a content license only after reviewing the actual source rights.
+text_license = ""
+
+[[modules]]
+id = "CS"
+label = "컴퓨터 과학·알고리즘"
+language = "ko"
+
+[paths]
+entries = 'data\entries.jsonl'
+sources = 'data\sources.jsonl'
+fonts = "fonts"
+figures = "figures"
+review = 'data\publication-review.json'
+
+[[modules]]
+id = "CS-EN"
+label = "Computer Science and Algorithms"
+language = "en"
+
