@@ -66,7 +66,7 @@ PDF 제목과 책갈피는 `book.title` 또는 언어별 `book.titles`에서 정
 
 공개판 생성은 로컬 작업이다. Git 추가, 업로드, 공개 배포는 자동 실행하지 않는다.
 배포할 때는 PDF와 출처표를 함께 검토하고 실제 자료의 조건을 따른다.
-`sources\private`, 검토 기록과 비공개 원문은 배포하지 않는다.
+PDF와 함께 저작권 서적(`sources\private\reference`), 대조문과 검토 기록은 배포하지 않는다. 근거 기록은 `7z\evidence.7z`로 저장소에서만 공유한다.
 
 ## 4. 정리
 
@@ -88,7 +88,7 @@ uv run --locked python scripts\encyclopedia.py pack
 
 `clean`은 구역 캐시(`out\prelayout`)를 지우고 빈 `out`을 없앤다. 그 밖의 파일이 남아 있으면 멈춘다. 중단된 작업의 파일은 생성 경로와 사용 여부를 먼저 확인한다. 검토가 끝난 견본과 임시 사본만 삭제한다. `tests\examples`는 회귀 테스트 입력이며, `drafts\first-edition`의 병합 전 원고는 후속 편집에 필요하다.
 
-정적 자산과 정본 데이터는 `7z\*.7z`만 Git에 넣는다. `fonts`, `figures`, `data\*.jsonl`, 검토본, 환경 파일, 키, 승인 기록과 비공개 근거는 제외한다. 이미 추적 중인 파일에는 `.gitignore`가 적용되지 않으므로 커밋 전 추적 목록도 확인한다.
+정적 자산과 정본 데이터는 `7z\*.7z`만 Git에 넣는다. `fonts`, `figures`, `data\*.jsonl`, 검토본, 환경 파일, 키, 승인 기록, 저작권 서적과 대조문은 제외한다. 이미 추적 중인 파일에는 `.gitignore`가 적용되지 않으므로 커밋 전 추적 목록도 확인한다.
 
 ## 명령 요약
 
