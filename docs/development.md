@@ -64,7 +64,7 @@ uv sync --locked
 | `scripts\wiki.py` | `KIWIX_DIR` 폴더의 위키백과 덤프 조회 |
 | `scripts\figures.py`, `scripts\figs` | 단계 그림(SVG) 생성. 묶음마다 `figs\batch_NN.py` |
 | `figures\svg-gallery.ps1` | 그림 미리보기 HTML 생성 |
-| `7z\*.7z` | Git에 넣는 자산 묶음. `fonts.7z`는 글꼴·라이선스, `figures.7z`는 SVG와 `scripts\figs` 그림 스크립트, `data.7z`는 정본·출처, `drafts.7z`는 원고, `docs.7z`는 조사용 JSONL을 담는다. `headwords.7z`는 표제어 폴더 전체의 별도 수동 백업이며 자동 갱신되지 않는다. 자동 압축은 `-mx=9`로 만든다. 기존 `scripts.7z`는 커밋하지 않는 로컬 백업이며, `figures.7z`에 그림 스크립트가 없는 구버전 환경의 복원에만 쓴다. |
+| `7z\*.7z` | Git에 넣는 자산 묶음. `fonts.7z`는 글꼴·라이선스, `figures.7z`는 SVG와 `scripts\figs` 그림 스크립트, `data.7z`는 정본·출처, `drafts.7z`는 원고, `docs.7z`는 조사용 JSONL을 담는다. `headwords.7z`는 표제어 폴더 전체, `evidence.7z`는 `sources\private`의 근거 기록·위키백과 발췌·검토 그림(저작권 서적 제외)을 담은 수동 묶음이며 자동 갱신되지 않는다. 근거를 고칠 때는 `7z x 7z\evidence.7z -aos`로 풀고, 고친 뒤 같은 파일 목록으로 다시 묶는다. 자동 압축은 `-mx=9`로 만든다. 기존 `scripts.7z`는 커밋하지 않는 로컬 백업이며, `figures.7z`에 그림 스크립트가 없는 구버전 환경의 복원에만 쓴다. |
 | `docs\last-render.md` | 실제 원고 렌더링 후 자동 갱신하는 판별 출력 기록. 로컬 기록이며 커밋하지 않는다 |
 | `tests` | 입력, 승인, 문구 중복과 실제 조판 회귀 테스트 |
 
@@ -80,7 +80,7 @@ uv sync --locked
 
 ## 다른 주제로 재사용
 
-이 폴더를 새 위치로 복사하되 `.venv`, `out`, `release`, 비공개 근거는 제외한다.
+이 폴더를 새 위치로 복사하되 `.venv`, `out`, `release`, 저작권 서적과 대조문은 제외한다.
 복사본에서 `encyclopedia.toml`을 바꾸고 `data`의 입력을 새로 작성한다.
 `uv sync --locked`로 환경을 다시 만든다. 스크립트는 작업 폴더가 아니라 프로젝트 위치를 기준으로 경로를 찾는다.
 

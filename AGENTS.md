@@ -44,7 +44,7 @@ Follow the source access order and rules for verifying that sources concern the 
 5. Use `prepare-review` to create an unapproved review form. The designated reviewer approves it only after completing all checks. Agents must not invent user approval or fill approval fields automatically.
 6. Run `render --publish` only when the hashes of approved inputs, code, fonts, and figures match.
 7. Once all language editions of the actual manuscript have PDFs, source lists, and reports, `post-update-clean` runs automatically once. Follow `.github\skills\post-update-clean\SKILL.md`: retain files needed for rerendering and later work, and remove unnecessary review outputs and temporary copies only after checking the public edition. Document the last render and changes.
-8. Commit fonts, licenses, SVGs, canonical entries, and sources (`data\*.jsonl`) only as archives in `7z`. Extract them first in a new working environment. Do not commit environment files, keys, private evidence, approval records, or review outputs.
+8. Commit fonts, licenses, SVGs, canonical entries, and sources (`data\*.jsonl`) only as archives in `7z`. Extract them first in a new working environment. Evidence logs, Wikipedia extracts, and review images under `sources\private` are shared in `7z\evidence.7z` so other contributors can maintain variants and later editions. Do not commit copyrighted reference books (`sources\private\reference`), same-language comparison texts (`comparisons.jsonl`), environment files, keys, approval records, or review outputs.
 
 `--sample` cannot be used for publication. If the review form is missing or outdated, do not bypass it; review again. Creating a publication edition does not mean uploading or distributing it externally.
 
